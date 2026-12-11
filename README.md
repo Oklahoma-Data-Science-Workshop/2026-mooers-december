@@ -4,8 +4,7 @@
 I will review the crystallographic computing software stack. Most routine tasks can be run locally, with or without AI. 
 We have moved most of this crystallographic software stack to OSCER to tackle non-routine tasks and datasets. 
 I will review scenarios where OSCER is useful, including the processing of multiple-pass X-ray diffraction image datasets. 
-I will present autoxds, which runs XDS and this pointless, aimless, and truncate from CCP4 with a single command. 
-Autoxds enables SLURM job arrays to test alternative data-processing parameters, including the resolution limit. 
+SLURM job arrays allow testing of alternative data-processing parameters, including the resolution limit, with a single command. 
 SLURM job arrays generalize to other fields where parameters are varied to obtain optimal results.
 
 
