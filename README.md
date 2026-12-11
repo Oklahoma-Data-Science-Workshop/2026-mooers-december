@@ -17,9 +17,8 @@ The corrected slides are posted in the PDF file.
 
 # Related Links
 
-- [autoxds-slurm](https://github.com/MooersLab/autoxds-slurm)
+
 - [bandicoot-ai](https://github.com/MooersLab/bandicoot-ai)
 - [bandicoot-el](https://github.com/MooersLab/bandicoot-el)
-- [autoxds for the Mac](https://github.com/MooersLab/autoxds4mac)
 - [Aimless Summary Table](https://github.com/MooersLab/aimless-summary-table-extraction)
 - [Wilson Plot](https://github.com/MooersLab/wilson-plots)
